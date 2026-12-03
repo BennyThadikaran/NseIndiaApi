@@ -228,7 +228,11 @@ class NSE:
         :raises NotADirectoryError: If ``download_folder`` exists but is not
             a directory.
         """
-        uAgent = "Mozilla/5.0 (Windows NT 10.0; rv:109.0) Gecko/20100101 Firefox/118.0"
+        # source: https://github.com/microlinkhq/top-user-agents
+        uAgent = (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        )
 
         headers = {
             "User-Agent": uAgent,
