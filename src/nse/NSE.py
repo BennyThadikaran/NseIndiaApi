@@ -150,7 +150,7 @@ class NSE:
     methods individually.
     """
 
-    __version__ = "5.2.0"
+    __version__ = "5.2.1"
     SEGMENT_EQUITY = "equities"
     SEGMENT_SME = "sme"
     SEGMENT_MF = "mf"
