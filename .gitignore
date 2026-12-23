@@ -159,8 +159,7 @@ cython_debug/
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
 
-bin/
-lib64
-pyvenv.cfg
-*.pkl
-docs/build
+.venv
+cookies.txt
+*.csv
+*.json
