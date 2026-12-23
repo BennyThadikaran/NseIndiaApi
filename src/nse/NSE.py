@@ -226,6 +226,10 @@ class NSE:
             ``"cookies.txt"``. Default ``None``.
         :type cookie_filename: Optional[str]
 
+        :param follow_redirects: Automatically follow HTTP redirects. Default
+            ``True``.
+        :type follow_redirects: bool
+
         :raises NotADirectoryError: If ``download_folder`` exists but is not
             a directory.
         """
