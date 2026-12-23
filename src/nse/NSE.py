@@ -183,6 +183,7 @@ class NSE:
         retry_config: Optional[RetryConfig] = None,
         timeout: int = 15,
         cookie_filename: Optional[str] = None,
+        follow_redirects=True,
     ):
         """Initialise the NSE client.
 
@@ -253,6 +254,7 @@ class NSE:
             retry_config=retry_config,
             timeout=timeout,
             cookie_filename=cookie_filename,
+            follow_redirects=follow_redirects,
         )
 
         # Used by NSE.option_chain(), create the hidden directory once.

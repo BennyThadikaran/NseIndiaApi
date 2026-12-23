@@ -10,7 +10,7 @@ class TestNseApiReportsH2(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         DIR = Path(__file__).parent
-        cls.nse = NSE(DIR, use_http2=True)
+        cls.nse = NSE(DIR, use_http2=True, follow_redirects=False)
         cls.date = get_last_working_date()
         print(
             f"\nRunning tests for NSE reports for date: {cls.date:%d %b %Y, %H:%M}.\n"

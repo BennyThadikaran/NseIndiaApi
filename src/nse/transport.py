@@ -84,6 +84,7 @@ class Transport:
         use_http2: bool = False,
         timeout: int = 15,
         cookie_filename: Optional[str] = None,
+        follow_redirects=True,
     ) -> None:
 
         self.timeout = timeout
@@ -108,6 +109,7 @@ class Transport:
 
         self.use_http2 = use_http2
         self.headers = headers
+        self.follow_redirects = follow_redirects
 
         self._start_session()
 
@@ -130,6 +132,7 @@ class Transport:
             headers=self.headers,
             http2=self.use_http2,
             timeout=self.timeout,
+            follow_redirects=self.follow_redirects,
         )
 
         cookies = self.cookie_store.load()

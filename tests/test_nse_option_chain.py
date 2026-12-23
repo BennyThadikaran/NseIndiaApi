@@ -10,7 +10,7 @@ from context import NSE
 class TestNSEOptionChain(unittest.TestCase):
     def setUp(self):
         DIR = Path(__file__).parent
-        self.nse = NSE(DIR, use_http2=False)
+        self.nse = NSE(DIR, use_http2=False, follow_redirects=False)
         self.cache_dir = DIR / ".opt-expiry-cache"
         self.cache_file = self.cache_dir / "nifty.txt"
 

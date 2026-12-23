@@ -12,7 +12,7 @@ class TestNseApiH2(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         DIR = Path(__file__).parent
-        cls.nse = NSE(DIR, use_http2=True)
+        cls.nse = NSE(DIR, use_http2=True, follow_redirects=False)
         print("\nRunning tests using http v2.\n")
 
     @classmethod

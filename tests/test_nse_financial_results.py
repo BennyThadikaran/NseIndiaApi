@@ -15,7 +15,7 @@ class TestNseFinancialResults(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.nse = NSE(download_folder=DIR, use_http2=False)
+        cls.nse = NSE(download_folder=DIR, use_http2=False, follow_redirects=False)
 
     @classmethod
     def tearDownClass(cls):
